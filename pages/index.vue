@@ -13,7 +13,7 @@
                   p-10 md:p-14">
 
         <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6 ">
-          More Than Three Ways To Survive In a Digital Ethics World
+          Where Data Meets Ethics
         </h1>
 
         <p class="text-gray-700 text-lg leading-relaxed">
@@ -76,7 +76,7 @@
 
       </div>
     </section>
-    <footer class="w-full sticky bottom-0 bg-white/90 opacity-90 h-[10%] flex items-center justify-start flex-cols-2">
+    <footer class="w-full sticky bottom-0 bg-white/90 opacity-90 h-[10%] flex items-center justify-center flex-cols-2 text-center">
       <div class="text-gray-700 text-sm leading-relaxed ml-5">
         <p>Sofiya Sinitsina</p>
         <p>sofiyasinitsina@arizona.edu</p>
